@@ -28,11 +28,11 @@ Grand Total
 
 
 ### Schematic Editor
-![Schematic View](schematic.png)
+![Schematic View](schematic.png.png)
 
 ### PCB Layout Editor
-![PCB Layout View](pcb-layout.png)
+![PCB Layout View](pcb-layout.png.png)
 
 ### 3D Viewer Render
-![3D Render View](3d-viewer.png)
+![3D Render View](3d-viewer.png.png)
 
